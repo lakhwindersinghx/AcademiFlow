@@ -1,6 +1,6 @@
 # 📌 Microsoft Fabric LMS Analytics Project
 
-This project builds an **end-to-end data pipeline** in Microsoft Fabric for analyzing Learning Management System (LMS) data. It processes student demographics, course enrollments, learning preferences, and performance metrics using Microsoft Fabric components such as **OneLake**, **Data Factory**, **Synapse Analytics**, and **Power BI**. Additionally, it includes **CI/CD automation** for seamless deployment and updates.
+This project is a comprehensive data pipeline project built using Microsoft Fabric, designed to analyze and visualize Learning Management System (LMS) data. It covers the full data lifecycle from ingestion to dashboarding—leveraging modern cloud-native tools to deliver insights into student performance, engagement, and learning trends.
 
 ---
 
@@ -12,24 +12,30 @@ This project builds an **end-to-end data pipeline** in Microsoft Fabric for anal
 
 ## 🚀 Features
 
-- ✅ **Data Pipeline**: Ingests, processes, and transforms LMS data from OneLake  
-- ✅ **Lakehouse & Data Warehouse**: Stores structured, semi-structured, and unstructured data  
-- ✅ **CI/CD Integration**: Automates deployment of Fabric workspaces, pipelines, and Power BI reports  
-- ✅ **Power BI Dashboards**: Visualizes student performance, learning trends, and completion rates  
-- ✅ **Security & Access Control**: Implements RBAC, OneLake access policies, and Row-Level Security (RLS)
+This project demonstrates how to:
 
+Seamlessly ingest and process educational datasets.
+
+Build a robust Lakehouse architecture with OneLake.
+
+Transform and model data using PySpark and SQL.
+
+Deliver insights through rich, interactive Power BI dashboards.
+
+Automate deployment using CI/CD pipelines.
 ---
 
 ## 📊 Data Processing Flow
 
 ```
-Raw → Landing      : Ingest raw data from LMS into OneLake  
-Landing → Bronze   : Clean and store structured data in the Bronze Lakehouse  
-Bronze → Silver    : Apply data transformations for analytics-ready datasets  
-Silver → Gold      : Aggregate final data using business logic in the Gold Lakehouse  
+Raw      → Landing : Initial ingestion from LMS systems  
+Landing  → Bronze  : Data cleansing and schema alignment  
+Bronze   → Silver  : Transformations for analytics-ready datasets  
+Silver   → Gold    : Final aggregations and business-level metrics  
+
 ```
 
-➡️ **End-to-End Orchestration**: Scheduling and execution managed via Data Factory Pipelines
+➡️ **End-to-End Pipeline Execution**: 
 
 ---
 
@@ -47,10 +53,14 @@ Silver → Gold      : Aggregate final data using business logic in the Gold Lak
 
 ## 🛠️ Tech Stack
 
-- **Microsoft Fabric**: OneLake, Data Factory, Synapse Analytics, Power BI  
-- **Azure Services**: Azure Data Lake Storage (ADLS), Azure Data Factory  
-- **Data Transformation**: PySpark, SQL  
-- **CI/CD Tools**: GitHub Actions, Azure DevOps  
+| Category       | Technologies Used                                      |
+| -------------- | ------------------------------------------------------ |
+| Cloud Platform | **Microsoft Fabric**, **Azure ADLS**, **Azure DevOps** |
+| Data Pipeline  | **OneLake**, **Data Factory**, **Synapse Notebooks**   |
+| Transformation | **PySpark**, **SQL**                                   |
+| Visualization  | **Power BI**                                           |
+| Automation     | **GitHub Actions**, **Azure Pipelines**                |
+
 
 ---
 
